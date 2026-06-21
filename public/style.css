@@ -1,0 +1,42 @@
+body {
+    font-family: 'Segoe UI','Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f111a;
+    color: #c9d1ff;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+.system-message {
+    color: red;
+    font-style: italic;
+}
+
+#messages {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+#messages li{
+    padding: 5px 1px;
+    margin: 6px 0;
+    border-radius: 12px;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+.own-message {
+    background-color: #0f113a;
+    color: whitesmoke;
+    margin-left: auto;
+    text-align: right;
+}
+.other-message{
+    background-color: #0f113a;
+    color: white;
+}
+.system-message{
+    background-color: transparent;
+    color: red;
+    font-style: italic;
+    text-align: center;
+    max-width: 100% !important;
+}
